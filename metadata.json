@@ -1,0 +1,6 @@
+{
+  "name": "Laberinto Arcade",
+  "description": "Videojuego arcade estilo Pac-Man con cuatro fantasmas con personalidades únicas, túneles laterales, potenciadores y niveles progresivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
